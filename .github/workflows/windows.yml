@@ -52,6 +52,8 @@ name: windows
 on:
   pull_request:
     types: [opened, synchronize, reopened, labeled]
+  push:
+    branches: [windows-arm64-ci]
   schedule:
     # 04:23 UTC daily. Off the hour, and away from nix.yml's Monday slot.
     - cron: '23 4 * * *'
